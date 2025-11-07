@@ -1,0 +1,4 @@
+{
+  "name": "whiteboard-collab",
+  "main": "./party/server.ts"
+}
